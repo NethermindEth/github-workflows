@@ -226,12 +226,7 @@ jobs:
         # job green on infrastructure failures and let the gate below decide on the output.
         continue-on-error: ${{ !inputs.fail_on_missing_review }}
         timeout-minutes: 20
-        # Our fork of the same upstream commit (v0.43.0) plus the timeout-to-fallback fix
-        # (AUT-495): a timed-out call no longer replays on the same model — tenacity excludes
-        # APITimeoutError and the litellm/OpenAI-client inner retries are pinned to 0 — so the
-        # fallback model actually gets tried. Owning the pin also means the code running with
-        # our gateway key is ours to read and change, not a third party's SHA.
-        uses: NethermindEth/pr-agent@2aa3a7da3ff45a9e95c05750702b88143bad0a73 # v0.43.0 + configurable timeout-to-fallback (branch nethermind-pin-v0.43.0)
+        uses: docker://pragent/pr-agent@sha256:94c7134dc1d6addde4e3d62738d6076996e3cf0ef561fc5e15eb72d46667e2dd # 0.51.0-github_action
         env:
           OPENAI.KEY: ${{ env.LITELLM_API_KEY || env.LLM_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -239,10 +234,6 @@ jobs:
           OPENAI.API_BASE: "https://litellm.nethermind.dev/v1" # non-secret; KEY comes from above
           CONFIG.MODEL: ${{ steps.select_model.outputs.model }}
           CONFIG.FALLBACK_MODELS: '["${{ inputs.fallback_model }}"]'
-          # Fail over on timeout instead of replaying the primary (AUT-495). Both settings
-          # exist in our pr-agent fork (pinned above) with upstream-preserving defaults, so
-          # the policy lives here: no same-model retry after a timeout, no hidden retries
-          # inside the completion client. Worst case per model = one ai_timeout.
           CONFIG.RETRY_SAME_MODEL_ON_TIMEOUT: "false"
           CONFIG.NUM_RETRIES: "0"
           CONFIG.CUSTOM_MODEL_MAX_TOKENS: "200000"
