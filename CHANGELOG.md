@@ -1,5 +1,19 @@
 # Changelog
 
+## [5.4.0](https://github.com/NethermindEth/github-workflows/compare/v5.3.0...v5.4.0) (2026-12-02)
+
+
+### Features
+
+* **ai-review:** add two agentarena repos to the command tailnet map ([#224](https://github.com/NethermindEth/github-workflows/issues/224)) ([de76de1](https://github.com/NethermindEth/github-workflows/commit/de76de12480280eb093d2b7eeb866ead7a1f4d7e))
+
+
+### Bug Fixes
+
+* **ai-review:** pin the PR-Agent image by digest [AUT-686] ([#228](https://github.com/NethermindEth/github-workflows/issues/228)) ([34fecb8](https://github.com/NethermindEth/github-workflows/commit/34fecb8f41e432863ff43adf8d932ef95ba1dd46))
+* **deps:** bump the all-github-actions group with 2 updates ([#227](https://github.com/NethermindEth/github-workflows/issues/227)) ([ee044ae](https://github.com/NethermindEth/github-workflows/commit/ee044aeb036d8f7a43e44b25acd58ee3538ad84c))
+* **deps:** bump the all-github-actions group with 3 updates ([#226](https://github.com/NethermindEth/github-workflows/issues/226)) ([c94da12](https://github.com/NethermindEth/github-workflows/commit/c94da12c21ed7a1d593be91f618483b69fcb8c04))
+
 ## [5.3.0](https://github.com/NethermindEth/github-workflows/compare/v5.2.0...v5.3.0) (2026-11-11)
 
 
