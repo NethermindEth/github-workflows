@@ -147,7 +147,7 @@ jobs:
       # /apps/litellm/code-reviewer-prod folder names it LITELLM_API_KEY, a per-repo
       # /github/workflows/<repo> folder (citizen-automations' convention) names it LLM_API_KEY.
       - name: PR-Agent -- run the commented command
-        uses: the-pr-agent/pr-agent@e673a02076ce09a4726c3d0c3cc85780e59ca52b # v0.50.0
+        uses: docker://pragent/pr-agent@sha256:94c7134dc1d6addde4e3d62738d6076996e3cf0ef561fc5e15eb72d46667e2dd # 0.51.0-github_action
         env:
           OPENAI.KEY: ${{ env.LITELLM_API_KEY || env.LLM_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
