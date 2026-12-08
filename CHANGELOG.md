@@ -1,5 +1,22 @@
 # Changelog
 
+## [5.4.0](https://github.com/NethermindEth/github-workflows/compare/v5.3.0...v5.4.0) (2026-12-08)
+
+
+### Features
+
+* **ai-review:** add two agentarena repos to the command tailnet map ([#224](https://github.com/NethermindEth/github-workflows/issues/224)) ([de76de1](https://github.com/NethermindEth/github-workflows/commit/de76de12480280eb093d2b7eeb866ead7a1f4d7e))
+
+
+### Bug Fixes
+
+* **ai-review:** pin the PR-Agent image by digest [AUT-686] ([#228](https://github.com/NethermindEth/github-workflows/issues/228)) ([34fecb8](https://github.com/NethermindEth/github-workflows/commit/34fecb8f41e432863ff43adf8d932ef95ba1dd46))
+* **deps:** bump filelock from 4.2.1 to 4.3.0 in /.github/requirements ([#229](https://github.com/NethermindEth/github-workflows/issues/229)) ([b2f6aae](https://github.com/NethermindEth/github-workflows/commit/b2f6aaee4ec41a16d8280a315ff0b1086d8dee7d))
+* **deps:** bump jfrog/setup-jfrog-cli ([78854fd](https://github.com/NethermindEth/github-workflows/commit/78854fdc7def56ac822bd1e45292cbc0fd8d3c70))
+* **deps:** bump jfrog/setup-jfrog-cli from 5.3.5 to 5.3.6 in the all-github-actions group ([#230](https://github.com/NethermindEth/github-workflows/issues/230)) ([78854fd](https://github.com/NethermindEth/github-workflows/commit/78854fdc7def56ac822bd1e45292cbc0fd8d3c70))
+* **deps:** bump the all-github-actions group with 2 updates ([#227](https://github.com/NethermindEth/github-workflows/issues/227)) ([ee044ae](https://github.com/NethermindEth/github-workflows/commit/ee044aeb036d8f7a43e44b25acd58ee3538ad84c))
+* **deps:** bump the all-github-actions group with 3 updates ([#226](https://github.com/NethermindEth/github-workflows/issues/226)) ([c94da12](https://github.com/NethermindEth/github-workflows/commit/c94da12c21ed7a1d593be91f618483b69fcb8c04))
+
 ## [5.3.0](https://github.com/NethermindEth/github-workflows/compare/v5.2.0...v5.3.0) (2026-11-11)
 
 
