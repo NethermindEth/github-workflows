@@ -85,7 +85,7 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: Set up JFrog CLI
-        uses: jfrog/setup-jfrog-cli@49e6499259d3300095fb184a0f6c137d1d56693b # v5.3.6
+        uses: jfrog/setup-jfrog-cli@6675b0cafba62cbd35fa7ea400b8add57b450719 # v5.3.7
 
       - name: Configure JFrog CLI
         env:
@@ -210,7 +210,7 @@ jobs:
 
       - name: Send notification on PR
         if: github.event.pull_request != null
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v3
         with:
           header: "Chart Compatibility Check"
           recreate: true
