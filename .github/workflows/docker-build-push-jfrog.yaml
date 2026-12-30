@@ -341,8 +341,9 @@ jobs:
           trivyignores: ${{ steps.trivy-ignore.outputs.file }}
           cache: "false"
         env:
-          TRIVY_DB_REPOSITORY: public.ecr.aws/aquasecurity/trivy-db
-          TRIVY_JAVA_DB_REPOSITORY: public.ecr.aws/aquasecurity/trivy-java-db
+          # Trivy tries the next registry when one is rate limited (429) or down (5xx).
+          TRIVY_DB_REPOSITORY: public.ecr.aws/aquasecurity/trivy-db,mirror.gcr.io/aquasec/trivy-db,ghcr.io/aquasecurity/trivy-db
+          TRIVY_JAVA_DB_REPOSITORY: public.ecr.aws/aquasecurity/trivy-java-db,mirror.gcr.io/aquasec/trivy-java-db,ghcr.io/aquasecurity/trivy-java-db
           TRIVY_DISABLE_VEX_NOTICE: true
 
       - name: Remove scan image
